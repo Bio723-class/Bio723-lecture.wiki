@@ -1,1 +1,24 @@
-Welcome to the Bio723-lecture wiki!
+
+## Course information
+
+* [[Instructor and TA]]
+* [[Office Hours]]
+* [[Learning Objectives]]
+* [[Texts]]
+* [[Syllabus]]
+* [[Grading]]
+* [[Expectations and Policies]]
+
+
+## R Cheat Sheets
+
+The folks who develop R Studio provide a number of very useful [R related Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/) to help you recall useful functions.  I'm going to highlight the most useful ones here:
+
+* [ggplot2 Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/data-visualization-2.1.pdf)
+* [dplyr Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/data-transformation.pdf)
+* [R Markdown Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/rmarkdown-2.0.pdf)
+
+## Lecture notes
+
+[Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
+
