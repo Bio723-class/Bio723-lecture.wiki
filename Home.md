@@ -18,7 +18,10 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [dplyr Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/data-transformation.pdf)
 * [R Markdown Cheat Sheet](https://github.com/rstudio/cheatsheets/raw/master/rmarkdown-2.0.pdf)
 
-## Lecture notes
+## Workbook
 
 [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
+## Lecture notes
+
+* [[Lecture 1: Introduction]]
