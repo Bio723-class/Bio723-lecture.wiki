@@ -13,8 +13,7 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
 
-* [Assignment 01](https://bio723-class.github.io/
-Bio723-assignments/01-assignment.html), due 06 September 2018 by 4:40pm.
+* [Assignment 01](https://bio723-class.github.io/Bio723-assignments/01-assignment.html), due 06 September 2018 by 4:40pm.
 
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
 
