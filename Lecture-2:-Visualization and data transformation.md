@@ -8,6 +8,13 @@
 * Learn how to use functions from the dplyr package to filter, select, arrange, transform, and summarize data
 * Learn how to use pipes to simplify analytical pipelines
 
+## Slides
+
+
+* [Slides: ggplot2 overview](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/ggplot-intro-slides.pdf)
+
+* [Slides: dplyr overview](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-dplyr.pdf)
+
 
 ## Assignment
 
