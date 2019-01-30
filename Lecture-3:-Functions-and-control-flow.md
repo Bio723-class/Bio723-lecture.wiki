@@ -10,6 +10,10 @@
 
 * [Slides: data wrangling](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-data-wrangling.pdf)
 
+## In class activities
+
+* Read and work through the activities in [Chapter 8 of the Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/functions-and-control-flow-statements.html)
+
 
 ## Assignment
 
