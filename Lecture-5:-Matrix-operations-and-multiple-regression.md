@@ -1,0 +1,21 @@
+## Learning goals checklist for this class session
+* Learn about basic matrix operations and their relationship to vector algebraic concepts
+* Learn about linear dependence/independence, matrix invertibility, and solutions to sets of simultaneously linear equations
+
+
+## Slides
+
+* [Introduction to matrices](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/intro-matrices/slides-intro-matrices.pdf)
+
+
+## Assignment
+
+**Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
+
+* [Assignment 05](https://bio723-class.github.io/Bio723-assignments/04-assignment.html), due 20 February 2019 by beginning of class.
+
+    -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
+
+## Readings
+
+- Wickens, T. D. The Geometry of multivariate statistics. --  Chapters 3 and 4.
