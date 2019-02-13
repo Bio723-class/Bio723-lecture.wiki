@@ -29,3 +29,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 2: Visualization and data transformation]]
 * [[Lecture 3: Functions and control flow]]
 * [[Lecture 4: Variables as vectors]]
+* [[Lecture 5: Matrices and multiple regression]]
