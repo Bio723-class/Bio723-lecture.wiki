@@ -1,6 +1,7 @@
 ## Learning goals checklist for this class session
 * Learn about basic matrix operations and their relationship to vector algebraic concepts
 * Learn about linear dependence/independence, matrix invertibility, and solutions to sets of simultaneously linear equations
+* Learn the matrix reprsentation of the multiple linear regression problem 
 
 
 ## Slides
