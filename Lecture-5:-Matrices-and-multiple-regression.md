@@ -17,5 +17,5 @@
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
 
 ## Readings
-
+- Bio 723 Workbook, [Chapter 9](https://bio723-class.github.io/Bio723-book/vectors-algebra.html) and [Chapter 10](https://bio723-class.github.io/Bio723-book/matrices-in-r.html)
 - Wickens, T. D. The Geometry of multivariate statistics. --  Chapters 3 and 4.
