@@ -32,3 +32,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 5: Matrices and multiple regression]]
 * [[Lecture 6: Producing awesome figures and notebooks]]
 * [[Lecture 7: More on regression]]
+* [[Lecture 8: Principal components analysis]]
