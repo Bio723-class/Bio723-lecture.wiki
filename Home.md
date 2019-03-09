@@ -33,3 +33,13 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 6: Producing awesome figures and notebooks]]
 * [[Lecture 7: More on regression]]
 * [[Lecture 8: Principal components analysis]]
+
+## Assignments
+
+* [Assignnment 01](https://bio723-class.github.io/Bio723-assignments/01-assignment.html)
+* [Assignnment 02](https://bio723-class.github.io/Bio723-assignments/02-assignment.html)
+* [Assignnment 03](https://bio723-class.github.io/Bio723-assignments/03-assignment.html)
+* [Assignnment 04](https://bio723-class.github.io/Bio723-assignments/04-assignment.html)
+* [Assignnment 05](https://bio723-class.github.io/Bio723-assignments/05-assignment.html)
+* [Assignnment 06](https://bio723-class.github.io/Bio723-assignments/06-assignment.html)
+* [Assignnment 07](https://bio723-class.github.io/Bio723-assignments/07-assignment.html)
