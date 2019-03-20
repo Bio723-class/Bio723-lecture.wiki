@@ -7,7 +7,7 @@
 
 ## Slides
 
-* [Singular Value Decomposition](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/singular-value-decomposition/slides-pca.pdf)
+* [Singular Value Decomposition](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/singular-value-decomposition/slides-svd.pdf)
 
 ## In class and Readings
 
