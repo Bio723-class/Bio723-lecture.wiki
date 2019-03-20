@@ -33,6 +33,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 6: Producing awesome figures and notebooks]]
 * [[Lecture 7: More on regression]]
 * [[Lecture 8: Principal components analysis]]
+* [[Lecture 9: Caconical variates analysis]]
 
 ## Assignments
 
@@ -43,3 +44,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [Assignnment 05](https://bio723-class.github.io/Bio723-assignments/05-assignment.html)
 * [Assignnment 06](https://bio723-class.github.io/Bio723-assignments/06-assignment.html)
 * [Assignnment 07](https://bio723-class.github.io/Bio723-assignments/07-assignment.html)
+* [Assignnment 08](https://bio723-class.github.io/Bio723-assignments/08-assignment.html)
