@@ -35,6 +35,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 8: Principal components analysis]]
 * [[Lecture 9: Singular value decomposition]]
 * [[Lecture 10: Canonical variates analysis]]
+* [[Lecture 11: Clustering]]
 
 ## Assignments
 
