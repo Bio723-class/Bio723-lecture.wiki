@@ -39,11 +39,12 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 ## Assignments
 
-* [Assignnment 01](https://bio723-class.github.io/Bio723-assignments/01-assignment.html)
-* [Assignnment 02](https://bio723-class.github.io/Bio723-assignments/02-assignment.html)
-* [Assignnment 03](https://bio723-class.github.io/Bio723-assignments/03-assignment.html)
-* [Assignnment 04](https://bio723-class.github.io/Bio723-assignments/04-assignment.html)
-* [Assignnment 05](https://bio723-class.github.io/Bio723-assignments/05-assignment.html)
-* [Assignnment 06](https://bio723-class.github.io/Bio723-assignments/06-assignment.html)
-* [Assignnment 07](https://bio723-class.github.io/Bio723-assignments/07-assignment.html)
-* [Assignnment 08](https://bio723-class.github.io/Bio723-assignments/08-assignment.html)
+* [Assignment 01](https://bio723-class.github.io/Bio723-assignments/01-assignment.html)
+* [Assignment 02](https://bio723-class.github.io/Bio723-assignments/02-assignment.html)
+* [Assignment 03](https://bio723-class.github.io/Bio723-assignments/03-assignment.html)
+* [Assignment 04](https://bio723-class.github.io/Bio723-assignments/04-assignment.html)
+* [Assignment 05](https://bio723-class.github.io/Bio723-assignments/05-assignment.html)
+* [Assignment 06](https://bio723-class.github.io/Bio723-assignments/06-assignment.html)
+* [Assignment 07](https://bio723-class.github.io/Bio723-assignments/07-assignment.html)
+* [Assignment 08](https://bio723-class.github.io/Bio723-assignments/08-assignment.html)
+* [Assignment 09](https://bio723-class.github.io/Bio723-assignments/09-assignment.html)
