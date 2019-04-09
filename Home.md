@@ -49,4 +49,4 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [Assignment 08](https://bio723-class.github.io/Bio723-assignments/08-assignment.html)
 * [Assignment 09](https://bio723-class.github.io/Bio723-assignments/09-assignment.html)
 * [Assignment 10](https://bio723-class.github.io/Bio723-assignments/10-assignment.html)
-* [Optional Literature Assignment](https://bio723-class.github.io/Bio723-assignments/Literature-assignment.html)
+* [Optional Literature Assignment](https://bio723-class.github.io/Bio723-assignments/Literature-assignment.html) -- Due by Friday, May 03, 2019
