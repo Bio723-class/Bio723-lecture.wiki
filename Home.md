@@ -37,6 +37,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 10: Canonical variates analysis]]
 * [[Lecture 11: Clustering]]
 * [[Lecture 12: Statistical simulation I]]
+* [[Lecture 13: Statistical simulation II]]
 
 ## Assignments
 
