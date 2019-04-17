@@ -7,7 +7,7 @@
 
 ## In class activities
 
-* [Bio 723 Course Notes: Clustering](https://bio723-class.github.io/Bio723-book/simulation-i-sampling-distributions.html)
+* [Bio 723 Course Notes: Statistical simulation I](https://bio723-class.github.io/Bio723-book/simulation-i-sampling-distributions.html)
 
 
 
