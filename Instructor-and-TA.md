@@ -2,5 +2,7 @@
   - email: paul.magwene@duke.edu
   - phone: 919-613-8159
   - office: FFSC 4103
-  
-* **TA**: none for Spring 2019
+
+* **TA**: Yi-Hong Ke
+  - email: yi.hong.ke@duke.edu
+  - office: 344 BioSci
