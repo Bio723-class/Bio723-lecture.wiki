@@ -5,4 +5,5 @@
 
 * **TA**: Yi-Hong Ke
   - email: yi.hong.ke@duke.edu
+  - phone: 919-973-8648
   - office: 344 BioSci
