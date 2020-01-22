@@ -12,7 +12,7 @@
 
 ## In class activities
 
-* Implement for-loop and vectorized versions of the following statistical functions (see slides and in class discussion):
+* Implement for-loop implementations of the following statistical functions (see slides and in class discussion):
 
   - Mean
   - Variance
