@@ -12,11 +12,11 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
 
-* [Assignment 04](https://bio723-class.github.io/Bio723-assignments/04-assignment.html), due 13 February 2019 by beginning of class.
+* [Assignment 04](https://bio723-class.github.io/Bio723-assignments/05-vector-stats.html), due 13 February 2019 by beginning of class.
 
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
 
 ## Readings
 
-- Wickens, T. D. The Geometry of multivariate statistics. --  Chapters 1 and 2. [Optional but **highly recommended**]
-- Bryant, P. 1984. Geometry, statistics, probability: variations on a common theme. American Statistician 38: 38-48. [JSTOR Link](http://www.jstor.org/stable/2683558) -- Concentrate on sections 1, 2 and 4. Best read *after* the Wickens chapters.
+- Wickens, T. D. The Geometry of multivariate statistics. --  Chapter 3.
+- Bryant, P. 1984. Geometry, statistics, probability: variations on a common theme. American Statistician 38: 38-48. [JSTOR Link](http://www.jstor.org/stable/2683558) -- Concentrate on sections 1, 2 and 4. Best read *after* the Wickens chapters 1-3.
