@@ -7,7 +7,7 @@
 
 ## In class Assignment
 
-* [In Class Assignment: Data wrangling](https://bio723-class.github.io/Bio723-assignments/07-regression-inclass.html)
+* [In Class Assignment: Linear Regression](https://bio723-class.github.io/Bio723-assignments/07-regression-inclass.html)
 
 
 ## Assignment
