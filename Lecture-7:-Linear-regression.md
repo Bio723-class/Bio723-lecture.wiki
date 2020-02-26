@@ -14,7 +14,7 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file.
 
-* [Assignment 04](https://bio723-class.github.io/Bio723-assignments/07-regression.html), due 04 Mar 2020 by beginning of class.
+* [Assignment 07](https://bio723-class.github.io/Bio723-assignments/07-regression.html), due 04 Mar 2020 by beginning of class.
 
 
 ## Homework
