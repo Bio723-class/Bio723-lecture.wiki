@@ -33,6 +33,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 6: Matrix operations]]
 * [[Lecture 7: Linear regression]]
 * [[Lecture 8: Linear regression II]]
+* [[Lecture 9: Additional regression models]]
 <!---
 * [[Lecture 2: Visualization and data transformation]]
 * [[Lecture 3: Functions and control flow]]
