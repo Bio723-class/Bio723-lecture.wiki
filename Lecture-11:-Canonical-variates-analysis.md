@@ -11,6 +11,8 @@
 
 * [Bio 723 Course Notes: Canonical Variates Analysis](https://bio723-class.github.io/Bio723-book/canonical-variates-analysis.html)
 
+* [CVA as two step PCA in R](https://bio723-class.github.io/Bio723-assignments/macleod-CVA-reconstruction.html)  -- there is an error in a couple of the figures in the Macleod article linked below.  This R notebook shows how to carry out CVA as a two-step PCA and shows the corrected figures.
+
 
 ## Assignment
 
