@@ -35,6 +35,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 8: Linear regression II]]
 * [[Lecture 9: Additional regression models]]
 * [[Lecture 10: Principal components analysis]]
+* [[Lecture 11: Canonical variates analysis]]
 <!---
 * [[Lecture 2: Visualization and data transformation]]
 * [[Lecture 3: Functions and control flow]]

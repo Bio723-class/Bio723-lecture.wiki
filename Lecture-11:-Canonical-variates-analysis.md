@@ -17,7 +17,7 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
 
-* [Assignment 09](https://bio723-class.github.io/Bio723-assignments/09-assignment.html), due 03 April 2019 by beginning of class.
+* [Assignment 10](https://bio723-class.github.io/Bio723-assignments/10-assignment.html), due 15 April 2020 by beginning of class.
 
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
 
@@ -25,6 +25,6 @@
 ## Readings
 
 *  Macleod, N. Paleomath 101, Groups II. Paleontological Association Newsletter, Issue 64. [MacLeod Groups II](https://www.palass.org/sites/default/files/media/palaeomath_101/article_11/article_11.pdf)
-    * Also see many other essays from MacLeod on multivariate techniques in the [PalaeoMath Series](https://www.palass.org/publications/newsletter/palaeomath-101) of the Palaeontological Association newsletter. 
+    * Also see many other essays from MacLeod on multivariate techniques in the [PalaeoMath Series](https://www.palass.org/publications/newsletter/palaeomath-101) of the Palaeontological Association newsletter.
 
 * N. A. Campbell and William R. Atchley. 1981. The Geometry of Canonical Variate Analysis. Systematic Zoology, 30(3): 268-280. http://www.jstor.org/stable/2413249
