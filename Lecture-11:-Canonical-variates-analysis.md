@@ -3,7 +3,6 @@
 * Understand how CVA differs from PCA and when each method is preferred
 * Learn how to carry out CVA in R
 
-
 ## Slides
 
 * [Canonical Variates Analysis](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-discriminant-analysis.pdf)
