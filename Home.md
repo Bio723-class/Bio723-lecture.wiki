@@ -36,6 +36,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 9: Additional regression models]]
 * [[Lecture 10: Principal components analysis]]
 * [[Lecture 11: Canonical variates analysis]]
+* [[Lecture 12: Clustering]]
 <!---
 * [[Lecture 2: Visualization and data transformation]]
 * [[Lecture 3: Functions and control flow]]
@@ -46,7 +47,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 
 * [[Lecture 9: Singular value decomposition]]
 * [[Lecture 10: Canonical variates analysis]]
-* [[Lecture 11: Clustering]]
+
 * [[Lecture 12: Statistical simulation I]]
 * [[Lecture 13: Statistical simulation II]]
 

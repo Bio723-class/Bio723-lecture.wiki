@@ -14,7 +14,7 @@
 * [Bio 723 Course Notes: Clustering](https://bio723-class.github.io/Bio723-book/clustering-in-r.html)
 
 
-## Assignment
+<!-- ## Assignment
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
 
@@ -24,4 +24,4 @@
 
 
 ## Readings
-
+ -->
