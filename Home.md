@@ -25,7 +25,8 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 ## Lecture notes
 
 * [[Lecture 0: Prior to the first class session]]
-* [[Lecture 1: Introduction]]
+
+<!-- * [[Lecture 1: Introduction]]
 * [[Lecture 2: Functions and control flow]]
 * [[Lecture 3: Visualization and data transformation]]
 * [[Lecture 4: Data wrangling]]
