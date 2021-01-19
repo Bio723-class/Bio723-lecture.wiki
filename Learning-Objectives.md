@@ -1,8 +1,10 @@
+Students who complete Bio 723 will:
 
-* Develop a good working knowledge of the R statistical computing language/environment
+* Learn key concepts and methods in multivariate statistics and machine learning that are commonly applied in the biological sciences
 
-* Provide the tools and knowledge to conduct reproducible computational and statistical research 
+* Develop a working knowledge of the R statistical computing language/environment
 
-* Introduce multivariate statistics from a geometric perspective, emphasizing the geometry of vector spaces.
+* Gain experience with tools to conduct reproducible computational and statistical research 
 
-* Learn basic computer programming concepts that will allow you to develop computational pipelines and carry out novel analyses of biological data
+* Develop skills to work efficiently with large data sets, in tasks such as filtering, restructuring, and data visualization
+
