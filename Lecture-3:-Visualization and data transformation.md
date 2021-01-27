@@ -15,22 +15,21 @@
 
 * [Slides: dplyr overview](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-dplyr.pdf)
 
-## In-class Assignment
+## In class work
 
-* [In Class Assignment: ggplot and dplyr](https://bio723-class.github.io/Bio723-assignments/03-ggplot-and-dplyr-inclass.html)
+* Work through chapters 6 and 7 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
 
 
 ## Assignment
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
 
-* [Assignment 03](https://bio723-class.github.io/Bio723-assignments/03-ggplot-dplyr.html), due 05 Febuary 2019 by beginning of class.
+* [Assignment 01](https://bio723-class.github.io/Bio723-assignments/01-ggplot-dplyr.html), due 03 Febuary 2021 by beginning of class.
 
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
 
 
 ## Readings
-  - Read Chapter 8 in the [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
-  - Read Chapters 6, 7, 13 in [R for Data Science](http://r4ds.had.co.nz/)
+  - Read Chapters 7 and 10-12 in [R for Data Science](http://r4ds.had.co.nz/)
 
 
