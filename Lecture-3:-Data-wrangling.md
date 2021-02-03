@@ -13,6 +13,8 @@
 
 * [Titanic Data set](https://github.com/Bio723-class/example-datasets/raw/master/titanic_csv_recoded.csv) -- a CSV file with information on passengers on the Titanic.  
 
+* Read/work through [Chapter 8](https://bio723-class.github.io/Bio723-book/data-wrangling.html) of the Bio 723 workbook
+
 
 ## Assignment
 
