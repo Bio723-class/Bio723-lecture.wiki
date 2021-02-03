@@ -21,4 +21,4 @@
 
 ## Homework
 
-  - Wickens, T. D. The Geometry of multivariate statistics. --  Chapters 1 and 2.
+  - Read Chapters 13-16 in [R for Data Science](http://r4ds.had.co.nz/) 
