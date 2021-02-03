@@ -11,7 +11,7 @@
 
 * [collabedit](http://collabedit.com) -- see shared linked provided in class
 
-* [Titanic Data set](https://github.com/bio304-class/bio304-course-notes/raw/master/datasets/titanic_data.csv) -- a CSV file with information on passengers on the Titanic.  
+* [Titanic Data set](https://github.com/Bio723-class/example-datasets/raw/master/titanic_csv_recoded.csv) -- a CSV file with information on passengers on the Titanic.  
 
 
 ## Assignment
