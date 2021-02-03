@@ -18,7 +18,7 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file.
 
-* [Assignment 04](https://bio723-class.github.io/Bio723-assignments/02-data-wrangling.html), due 10 February 2021 by beginning of class.
+* [Assignment 02](https://bio723-class.github.io/Bio723-assignments/02-data-wrangling.html), due 10 February 2021 by beginning of class.
 
 
 ## Homework
