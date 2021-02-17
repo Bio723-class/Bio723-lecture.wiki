@@ -29,6 +29,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 2: Visualization and data transformation]]
 * [[Lecture 3: Data wrangling]]
 * [[Lecture 4: Variables as vectors]]
+* [[Lecture 5: Matrix operations]]
 <!-- 
 * [[Lecture 2: Functions and control flow]]
 * [[Lecture 3: Visualization and data transformation]]
