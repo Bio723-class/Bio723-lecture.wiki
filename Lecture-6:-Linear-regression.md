@@ -5,6 +5,11 @@
 * Learn how to fit linear regression models in R
 * Learn how to create 3D plots in R
 
+## Slides
+
+* [Introduction to matrices](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-regression-ANOVA.pdf)
+
+
 
 ## Assignment
 
