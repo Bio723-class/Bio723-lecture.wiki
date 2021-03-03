@@ -7,7 +7,7 @@
 
 ## Slides
 
-* [Introduction to matrices](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-regression-ANOVA.pdf)
+* [Regression and ANOVA](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-regression-ANOVA.pdf)
 
 
 
@@ -22,4 +22,6 @@
 
 * Bio 723 Workbook, [Chapters 11 and 12](https://bio723-class.github.io/Bio723-book/index.html)
 
-  - Wickens, T. D. The Geometry of multivariate statistics. --  Chapters 5, 6, 8.
+* Wickens, T. D. The Geometry of multivariate statistics. --  Chapters 5, 6, 8.
+
+* Clayton, A. 2020. How eugenics shaped statistics. [Nautilius, 92](https://nautil.us/issue/92/frontiers/how-eugenics-shaped-statistics)
