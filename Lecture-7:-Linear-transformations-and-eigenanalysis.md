@@ -10,7 +10,7 @@
 
 ## Readings and Videos
 
-- Wickens, T. D. The Geometry of multivariate statistics. --  Chapter 4
+- Wickens, T. D. The Geometry of multivariate statistics --  Chapter 9
 
 - Please watch these videos by Grant Sanderson:
     - [Eigenvectors and eigenvalues](https://www.youtube.com/watch?v=PFDu9oVAE-g)
