@@ -7,7 +7,7 @@
 
 ## Slides
 
-* [Principal Components Analysis](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-pca-updated.pdf)
+* [Principal Components Analysis](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-PCA-updated.pdf)
 
 ## In class and Readings
 
@@ -18,7 +18,7 @@
 
 **Assignment Submission**: Be sure to submit your assignment via Sakai, as an R Markdown file *and* the knit HTML document produced by your markdown file.
 
-* [Assignment 09](https://bio723-class.github.io/Bio723-assignments/09-principal-components.html), due 31 March 2021 by beginning of class.
+* [Assignment 06](https://bio723-class.github.io/Bio723-assignments/09-principal-components.html), due 31 March 2021 by beginning of class.
 
     -- You can download a template R Markdown document for assignment at: [homework-template.Rmd](https://raw.githubusercontent.com/Bio723-class/Bio723-lecture/master/homework-template.Rmd)
 
