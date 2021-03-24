@@ -33,6 +33,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[24 February: No class session, Readings]]
 * [[Lecture 6: Linear regression]]
 * [[Lecture 7: Linear transformations and eigenanalysis]]
+* [[Lecture 8: Principal components analysis]]
 <!-- 
 * [[Lecture 2: Functions and control flow]]
 * [[Lecture 3: Visualization and data transformation]]
