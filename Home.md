@@ -35,6 +35,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 * [[Lecture 7: Linear transformations and eigenanalysis]]
 * [[Lecture 8: Principal components analysis]]
 * [[Lecture 9: Canonical variates analysis]]
+* [[Lecture 10: Clustering]]
 <!-- 
 * [[Lecture 2: Functions and control flow]]
 * [[Lecture 3: Visualization and data transformation]]
