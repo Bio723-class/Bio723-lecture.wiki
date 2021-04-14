@@ -6,7 +6,7 @@
 
 ## Slides
 
-* [Additional regression models](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-non-linear-regression.pdf)
+* [Non-linear regression models](https://github.com/Bio723-class/Bio723-lecture/raw/master/slides/slides-non-linear-regression.pdf)
 
 
 ## In class activities
