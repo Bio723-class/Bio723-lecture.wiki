@@ -21,6 +21,7 @@ The folks who develop R Studio provide a number of very useful [R related Cheat 
 ## Workbook
 
 [Bio 723 Workbook](https://bio723-class.github.io/Bio723-book/index.html)
+
     * See the git repository for the course workbook [here](https://github.com/Bio723-class/Bio723-book) for source code and final versions corresponding to different offerings of this course.
 
 ## Lecture notes
